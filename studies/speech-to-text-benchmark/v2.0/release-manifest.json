@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "study": "speech-to-text-benchmark",
+  "repository_version": "v2.0",
+  "source_publication_date": "2026-12-07",
+  "repository_import_date": "2027-01-01",
+  "source_repository": "https://github.com/rab2323s-creator/sxf-ai",
+  "source_article": "https://sxf.si/research/speech-to-text-benchmark/",
+  "source_snapshot": "d14937640f24a0642795075f17024b175c3991d3",
+  "files": [
+    {
+      "path": "data/citation.bib",
+      "source_path": "research/speech-to-text-benchmark/data/citation.bib",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "fea4629c13b94a276abd5d11d5fd898d551a7ea0",
+      "bytes": 345,
+      "sha256": "ef92680373fa9bd92c04b89e8b64fc462ce9366e7aeb9ebf5a37607ff7ce1b96"
+    },
+    {
+      "path": "data/dataset.json",
+      "source_path": "research/speech-to-text-benchmark/data/dataset.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "bc1011ac157c03e2b358408023d4d88aa3e4c875",
+      "bytes": 830,
+      "sha256": "28510e62f4fb53eb2696580edc54af8a657921106cfad0289105de8c0731e255"
+    },
+    {
+      "path": "data/manifest.csv",
+      "source_path": "research/speech-to-text-benchmark/data/manifest.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "2d5a0f03dda6ed3b6620d8aa2995300fc20b5163",
+      "bytes": 65965,
+      "sha256": "e80cc35a22c2ae28d7bc26b2efbcce3a352ac59a919223934cd2c7666a832d22"
+    },
+    {
+      "path": "data/original-analysis.json",
+      "source_path": "research/speech-to-text-benchmark/data/original-analysis.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "eeecf1928fb915de5785edd4fa2b6dc57f10ce6f",
+      "bytes": 808,
+      "sha256": "d0e8a0c66323808eac5c4ada7f8875ecab085820322d743bf46a2882a3337b02"
+    },
+    {
+      "path": "data/original-evidence.zip",
+      "source_path": "research/speech-to-text-benchmark/data/original-evidence.zip",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "e92ccc1ca7788444079555ebb12b031ed08c2247",
+      "bytes": 164168,
+      "sha256": "910dd38eec12b56540786713fa729d9858e00804f2b75251b756d9941d380750"
+    },
+    {
+      "path": "data/original-metadata.json",
+      "source_path": "research/speech-to-text-benchmark/data/original-metadata.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "9fee05bf486aad2a8de7aafbf35de1d8b78c5cc1",
+      "bytes": 9129,
+      "sha256": "2cca972cdbf7b80cbe4e11a1725eb0773620dcaf20f8c101c096305ed430da47"
+    },
+    {
+      "path": "data/original-paired_differences.csv",
+      "source_path": "research/speech-to-text-benchmark/data/original-paired_differences.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "7e50e4214a3013ea16fbee1eef86b75b7962b6c9",
+      "bytes": 1663,
+      "sha256": "ad7136a3f2d5cabf4912fbb537d99e3f1322866dc2bf8d05814c8b3c9303aa4d"
+    },
+    {
+      "path": "data/original-summary.csv",
+      "source_path": "research/speech-to-text-benchmark/data/original-summary.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "f3314126e07b2d2bb172d6db406002bcb4ea180f",
+      "bytes": 4884,
+      "sha256": "ba58009f73566a16fc502b4adf73b98467e7cec51ec8973bee50081e6687eaf4"
+    },
+    {
+      "path": "data/original-trials.csv",
+      "source_path": "research/speech-to-text-benchmark/data/original-trials.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "3eb7c31be738d792401dba0f066a1120eb64051b",
+      "bytes": 1066721,
+      "sha256": "373a46c785b985d763524f3733ff8aa74f1fe14ee1b0346f0faf69349b22c68e"
+    },
+    {
+      "path": "data/original-validation.json",
+      "source_path": "research/speech-to-text-benchmark/data/original-validation.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "265137517285c1e3de3bceedb9107b5d1c6bcaa9",
+      "bytes": 113,
+      "sha256": "a188e2be35a4f411162ed687e1f9e5285d2ce377eb7eb73dd443361a6aff5842"
+    },
+    {
+      "path": "data/sxf-analysis.json",
+      "source_path": "research/speech-to-text-benchmark/data/sxf-analysis.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "b9fb77105018b1e07e4ba1fbab12ad78c31d103f",
+      "bytes": 8633,
+      "sha256": "b60121bfe01a8e4279e893b249de5f8d1baf92ca4c1313b614dc01670a28ba55"
+    },
+    {
+      "path": "data/sxf-summary.csv",
+      "source_path": "research/speech-to-text-benchmark/data/sxf-summary.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "9aaf13cfb9a8aaf8d9fa59193b3f35bfbf0b9bd5",
+      "bytes": 1590,
+      "sha256": "3ae52cffd5ada29ffbf251a703415ca4b903b231c229c3d0b94b6f1ad98f4d30"
+    },
+    {
+      "path": "protocol/README.md",
+      "source_path": "research/speech-recognition-benchmark/README.md",
+      "source_commit": "ca51f74a3ae211fef403025bbd31abb1415a41e1",
+      "source_git_blob_sha1": "8385133b8b3d147c9fff42e3cb5dae85147951f5",
+      "bytes": 3845,
+      "sha256": "e2a5bdfd52a836f1270dc43c70efca45bca4d86c14a9944be53daca6649a65cc"
+    },
+    {
+      "path": "protocol/benchmark.py",
+      "source_path": "research/speech-recognition-benchmark/benchmark.py",
+      "source_commit": "ca51f74a3ae211fef403025bbd31abb1415a41e1",
+      "source_git_blob_sha1": "fb2568761641f92e0e5e2a26a2fc1dc95ba153d3",
+      "bytes": 16994,
+      "sha256": "3aeee219e517e440f54964bc73b289f25e525f6c1b07fd960b59dc5994fd9034"
+    },
+    {
+      "path": "protocol/requirements-onnx.txt",
+      "source_path": "research/speech-recognition-benchmark/requirements-onnx.txt",
+      "source_commit": "ca51f74a3ae211fef403025bbd31abb1415a41e1",
+      "source_git_blob_sha1": "891724eb30afd33fc9aebe687193edc7b6ea7689",
+      "bytes": 90,
+      "sha256": "4ffed761786706ca402dabc9dcdbec64e1f406477109ac44f66b945b0dd7ff2f"
+    },
+    {
+      "path": "protocol/requirements-whisper.txt",
+      "source_path": "research/speech-recognition-benchmark/requirements-whisper.txt",
+      "source_commit": "ca51f74a3ae211fef403025bbd31abb1415a41e1",
+      "source_git_blob_sha1": "783d978550e30e9bdd92d109e06f0361d8ab7e6e",
+      "bytes": 110,
+      "sha256": "ee96bb4c8f4a387b0eb2f1a732cead0840a2c0685839366f4a86549e0c28ed02"
+    },
+    {
+      "path": "protocol/requirements.txt",
+      "source_path": "research/speech-recognition-benchmark/requirements.txt",
+      "source_commit": "ca51f74a3ae211fef403025bbd31abb1415a41e1",
+      "source_git_blob_sha1": "7ffe3a1601904e7fec292846e958b67746abb84f",
+      "bytes": 69,
+      "sha256": "01a11c1c5df4286b8f77d6d7b43896d6f103e8f396d8ae061914c701b914e76e"
+    },
+    {
+      "path": "protocol/sxf-stt-expanded.yml",
+      "source_path": ".github/workflows/sxf-stt-expanded.yml",
+      "source_commit": "ca51f74a3ae211fef403025bbd31abb1415a41e1",
+      "source_git_blob_sha1": "0ba2acc219369b55d0958b5cc15259c10117cd71",
+      "bytes": 4102,
+      "sha256": "5346e965bc62250c0550a56b59641312ad0219427f4f96788421e9ed35fc351c"
+    }
+  ],
+  "external_files": [
+    {
+      "path": "research/speech-to-text-benchmark/data/corpus.zip",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "eadc2a8ad50ee3a3cfb3899a9a7169a218a0534e",
+      "bytes": 31808755,
+      "url": "https://github.com/rab2323s-creator/sxf-ai/blob/d14937640f24a0642795075f17024b175c3991d3/research/speech-to-text-benchmark/data/corpus.zip",
+      "reason": "Large previously published audio corpus; linked rather than duplicated. Retains original source attribution and per-audio SHA-256 manifest. The archive itself was not downloaded or rehashed in this import."
+    }
+  ],
+  "verification_scope": "Original aggregation reproduces all six published outputs byte-for-byte in the tested environment; audio/model inference not repeated."
+}

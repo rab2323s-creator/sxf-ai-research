@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: Please cite the canonical study and version when using these materials.
+title: 'Invoice OCR Accuracy Benchmark: When Three Engines Agree on the Wrong Amount'
+type: dataset
+authors:
+- family-names: Abou Ghazy
+  given-names: Rabeh
+  website: https://www.linkedin.com/in/rabeh-abou-ghazy/
+- name: SXF / AI Research Team
+  website: https://sxf.si/research/
+version: v1.0
+date-released: '2026-12-17'
+url: https://sxf.si/research/invoice-ocr-benchmark/
+repository-code: https://github.com/rab2323s-creator/sxf-ai-research/tree/main/studies/invoice-ocr-benchmark/v1.0
+abstract: '720 main OCR calls: 360 controlled, 300 new real-receipt calls, 60 repeated
+  controlled calls; three engines. Local source-archive replay passed; 6,480 policy
+  decisions, 3,960 gate decisions and 60 repeat hashes. No OCR inference repeated.'
+keywords:
+- Document intelligence
+- AI benchmark
+- reproducible research
+preferred-citation:
+  type: report
+  title: 'Invoice OCR Accuracy Benchmark: When Three Engines Agree on the Wrong Amount'
+  authors:
+  - family-names: Abou Ghazy
+    given-names: Rabeh
+  - name: SXF / AI Research Team
+  year: 2026
+  url: https://sxf.si/research/invoice-ocr-benchmark/
+  notes: Source date 2026-12-17; evidence imported 2027-01-01; repository folder v1.0.

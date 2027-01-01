@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "study": "gemini-transcribe-benchmark",
+  "repository_version": "v1.1",
+  "source_publication_date": "2026-12-13",
+  "repository_import_date": "2027-01-01",
+  "source_repository": "https://github.com/rab2323s-creator/sxf-ai",
+  "source_article": "https://sxf.si/research/gemini-transcribe-benchmark/",
+  "source_snapshot": "d14937640f24a0642795075f17024b175c3991d3",
+  "files": [
+    {
+      "path": "data/README.md",
+      "source_path": "research/gemini-transcribe-benchmark/data/README.md",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "9a86ca17a493ad4ead62a7c325d87ecfdf601673",
+      "bytes": 3256,
+      "sha256": "eb8bfde20e858d2148d848fbd9cbd63d3d8dd841fdbf8c42cc271392a0ac7f0f"
+    },
+    {
+      "path": "data/VOICECODEBENCH-LICENSE.txt",
+      "source_path": "research/gemini-transcribe-benchmark/data/VOICECODEBENCH-LICENSE.txt",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "66f4c1d6cb23c5e8355725f6fb32c2ff8f0c40a3",
+      "bytes": 1531,
+      "sha256": "017f7381243146f1b7aaa27a048d3e2e6a1172e2398e713620b6719661d44801"
+    },
+    {
+      "path": "data/analyze-workplace.py",
+      "source_path": "research/gemini-transcribe-benchmark/data/analyze-workplace.py",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "e8bcba6d2ba63809f016121bccd33e4ca4b7be08",
+      "bytes": 1908,
+      "sha256": "57d36497fe8d77ab050b2358bbf59f86810a8888b52b2af4ed34188e36e945fe"
+    },
+    {
+      "path": "data/analyze.py",
+      "source_path": "research/gemini-transcribe-benchmark/data/analyze.py",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "6874d8062bb787255b707869da136cda9bc4135b",
+      "bytes": 3501,
+      "sha256": "73bf027fd39be95159633f0dce4da44354144f9f9d77e45ce9881ae65c3b5a73"
+    },
+    {
+      "path": "data/results.csv",
+      "source_path": "research/gemini-transcribe-benchmark/data/results.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "e970693e4348cdd220b1f692fb550a0049001160",
+      "bytes": 16915,
+      "sha256": "257001d42f47d9951b9866b31014fa12acb9300c31a09a7b87f83df2bce2604a"
+    },
+    {
+      "path": "data/results.json",
+      "source_path": "research/gemini-transcribe-benchmark/data/results.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "81a8c2689023cf72acdb8cd72832710a970c1499",
+      "bytes": 195219,
+      "sha256": "1026767cd6792e21a3fd53d508edcbe10bc8ef808501abd9cb891f1d44a63e6c"
+    },
+    {
+      "path": "data/summary-v1.1.json",
+      "source_path": "research/gemini-transcribe-benchmark/data/summary-v1.1.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "1c4202f4fd3bd71f1dbc76939a1158b5d5c1b502",
+      "bytes": 831,
+      "sha256": "22b0d49fb602fc553e2773da618a3c85a7fd102d833081b210f342f68b6706de"
+    },
+    {
+      "path": "data/summary.json",
+      "source_path": "research/gemini-transcribe-benchmark/data/summary.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "7f47c1b822e66c83ded7ae82c4e04f219b41c7ba",
+      "bytes": 3224,
+      "sha256": "2634375db1e9f133bcf1f9b6535d02517db68f652989608f7aacc3c236a4780c"
+    },
+    {
+      "path": "data/workplace-v1.1.csv",
+      "source_path": "research/gemini-transcribe-benchmark/data/workplace-v1.1.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "c41da1866c66939d693a1b019527a5499f3e2fb6",
+      "bytes": 1632,
+      "sha256": "5c1d23f4bf2e2b0df5822f5d01b566b52d5ba9007b6106321686fa8e5254c396"
+    },
+    {
+      "path": "data/workplace-v1.1.json",
+      "source_path": "research/gemini-transcribe-benchmark/data/workplace-v1.1.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "2389a319a05e54d9add577097caae6b7f7070f64",
+      "bytes": 73000,
+      "sha256": "384b04cbf7ba17370ab31651a4706360c177e31afa2bd7d044866ae2430316d8"
+    }
+  ],
+  "external_files": [],
+  "verification_scope": "Both original analysis scripts pass and published WER groups, baseline bootstrap and extension diagnostics agree. No API rerun."
+}

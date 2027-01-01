@@ -1,5 +1,12 @@
 # Changelog
 
+## Research collection expansion — 2027-01-01
+
+- Repository renamed to `sxf-ai-research`; updated root citation, research index and scoped rights documentation.
+- Added four versioned evidence collections for speech recognition, OCR, Gemini Transcribe and Claude financial reliability. Mirrored previously published source files without changing bytes.
+- Added per-study provenance manifests, citations and offline replay verifier. Large speech audio corpus and OCR evidence ZIP linked at immutable source commit; inference and independent evaluation not repeated.
+- Preserved the first search benchmark release and its verification script unchanged.
+
 ## v2027.1 — 2027-01-01
 
 - Initial repository edition of the published SXF AI Search Benchmark (study version 2.0).

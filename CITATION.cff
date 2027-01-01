@@ -1,35 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this benchmark, please cite the specific study and version."
-title: "SXF AI Search Benchmark"
+message: Please cite the specific study and version if using its evidence; cite this
+  collection for the archive as a whole.
+title: SXF AI Research
 type: dataset
 authors:
-  - family-names: "Abou Ghazy"
-    given-names: "Rabeh"
-    website: "https://www.linkedin.com/in/rabeh-abou-ghazy/"
-  - name: "SXF / AI Research Team"
-    website: "https://sxf.si/research/"
-version: "v2027.1"
-date-released: 2027-01-01
-repository-code: "https://github.com/rab2323s-creator/sxf-ai-search-benchmark"
-url: "https://sxf.si/research/"
-abstract: "A versioned research repository for empirical AI search benchmarks, sanitized observation datasets, reference evidence and reproducible analysis."
+- family-names: Abou Ghazy
+  given-names: Rabeh
+  website: https://www.linkedin.com/in/rabeh-abou-ghazy/
+- name: SXF / AI Research Team
+  website: https://sxf.si/research/
+date-released: '2027-01-01'
+repository-code: https://github.com/rab2323s-creator/sxf-ai-research
+url: https://sxf.si/research/
+abstract: A persistent research archive for original empirical AI search, speech recognition,
+  document intelligence and agent reliability studies, public evidence, and reproducible
+  analysis.
 keywords:
-  - AI search
-  - search engine evaluation
-  - citation analysis
-  - answer consistency
-  - benchmark
-  - reproducible research
-preferred-citation:
-  type: report
-  title: "Google AI Mode vs ChatGPT Search (2027): A Benchmark of 100 Questions and 600 Search Attempts"
-  authors:
-    - family-names: "Abou Ghazy"
-      given-names: "Rabeh"
-    - name: "SXF / AI Research Team"
-  year: 2027
-  institution:
-    name: "SXF / AI"
-  url: "https://sxf.si/research/google-ai-mode-vs-chatgpt-search/"
-  version: "2.0"
-  notes: "2027 edition; data collected 28–29 December 2026 UTC. Repository release v2027.1."
+- AI benchmark
+- AI search
+- speech recognition
+- OCR
+- agent reliability
+- reproducible research

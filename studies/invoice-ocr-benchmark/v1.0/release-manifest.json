@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "study": "invoice-ocr-benchmark",
+  "repository_version": "v1.0",
+  "source_publication_date": "2026-12-17",
+  "repository_import_date": "2027-01-01",
+  "source_repository": "https://github.com/rab2323s-creator/sxf-ai",
+  "source_article": "https://sxf.si/research/invoice-ocr-benchmark/",
+  "source_snapshot": "d14937640f24a0642795075f17024b175c3991d3",
+  "files": [
+    {
+      "path": "data/CITATION.cff",
+      "source_path": "research/invoice-ocr-benchmark/data/CITATION.cff",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "fecc931a8b05c643b090d1a37a63f8b1d41ebeb6",
+      "bytes": 576,
+      "sha256": "efda69bf41119b32c0d1f77eb4394568e6fc049e343697dc76fe17a5ba8dcc7b"
+    },
+    {
+      "path": "data/README.md",
+      "source_path": "research/invoice-ocr-benchmark/data/README.md",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "2b9d93e0bde9c9ce88aa48b0c4c07117cde022d0",
+      "bytes": 4484,
+      "sha256": "f99ea44ae66957bc9c992f0427774103517d8a98089c6935cbd0d7f8ad1e5c8c"
+    },
+    {
+      "path": "data/audit.json",
+      "source_path": "research/invoice-ocr-benchmark/data/audit.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "898db9d310a2c9addb20168322babbae5c57a770",
+      "bytes": 299,
+      "sha256": "0645dfdf609b19b465e1dcb155097a3b68e333da2e1ff814d77b9668f2d26b9d"
+    },
+    {
+      "path": "data/citation.bib",
+      "source_path": "research/invoice-ocr-benchmark/data/citation.bib",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "43a15b50a320da291a8a9234732af182074c64d0",
+      "bytes": 385,
+      "sha256": "e6c6b993c56443f8eb2a74cf44a5a2023752bd0cfe28efc508855856351c4bb8"
+    },
+    {
+      "path": "data/final_protocol.json",
+      "source_path": "research/invoice-ocr-benchmark/data/final_protocol.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "600af3868f5e62641376c6d6756a03e7f741774d",
+      "bytes": 1989,
+      "sha256": "7c95e505f1caad99c0ca97a08cf32609ce8c1b00675d2f3e51b8f5ff66e0b217"
+    },
+    {
+      "path": "data/final_summary.csv",
+      "source_path": "research/invoice-ocr-benchmark/data/final_summary.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "f43dc8cd3a3163985e0b2af186f4e49de3389a6b",
+      "bytes": 3553,
+      "sha256": "4a1d44fe2c278470d97007a0364866e5460202b5f7bc9916c0f12a414c3d0fa7"
+    },
+    {
+      "path": "data/run_final.py",
+      "source_path": "research/invoice-ocr-benchmark/data/run_final.py",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "3e9b6573336751ccdc17fc0d297357191ccce4d3",
+      "bytes": 14282,
+      "sha256": "3efa415d915d51140d766625a400016c8756f59e97da6298e950b18860cd800e"
+    },
+    {
+      "path": "data/v03_original.py",
+      "source_path": "research/invoice-ocr-benchmark/data/v03_original.py",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "f982a496e9353d9320dabb78e0e21718ccb7b16e",
+      "bytes": 19270,
+      "sha256": "404ac22400b19e76d0e85ce2bd16ab35598f92bb994c1e93aac1a5a0726b4119"
+    },
+    {
+      "path": "data/v03_protocol.json",
+      "source_path": "research/invoice-ocr-benchmark/data/v03_protocol.json",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "2ae605571a3ee2a162e535a2cf6e1bed2fed0b49",
+      "bytes": 3023,
+      "sha256": "ca2606d9d72f811dc3c1342f9f7bfb93f451d398cd5fb15f17630b5e11f44842"
+    },
+    {
+      "path": "data/v03_summary.csv",
+      "source_path": "research/invoice-ocr-benchmark/data/v03_summary.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "b577748602c289b35a50dc4c74d5af8c7ac5f370",
+      "bytes": 21000,
+      "sha256": "a83bd74eb6208c42c563516f82e962d583ed64b28f5101b0402d650c921b9313"
+    },
+    {
+      "path": "data/verify.py",
+      "source_path": "research/invoice-ocr-benchmark/data/verify.py",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "0c71f37cb9637da8af21e659b06939d317aaa916",
+      "bytes": 3685,
+      "sha256": "d06e4de76d24e7c07b52656010a0e187d42606438ce2274ec46a95e44522a6c8"
+    },
+    {
+      "path": "moneytrace-research.pdf",
+      "source_path": "research/invoice-ocr-benchmark/moneytrace-research.pdf",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "72d02d24006419474b7c8ac28e0e90192e13978b",
+      "bytes": 418674,
+      "sha256": "c7315672a8682a7117bdcb668a1101d388988f1992bd1d5f063d43d6a4bb3b00"
+    }
+  ],
+  "external_files": [
+    {
+      "path": "data/moneytrace-evidence.zip",
+      "source_path": "research/invoice-ocr-benchmark/data/moneytrace-evidence.zip",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "83a127e9f6dff3c7a5c820f5e9f51e0581a1a3f9",
+      "bytes": 1030347,
+      "sha256": "6cfbba90c5641d80dc89fd1b59d91c48448ebd0b66398bd6b29cc7008fd58e3a",
+      "url": "https://github.com/rab2323s-creator/sxf-ai/blob/d14937640f24a0642795075f17024b175c3991d3/research/invoice-ocr-benchmark/data/moneytrace-evidence.zip",
+      "reason": "Previously public evidence archive linked at its immutable source rather than redistributed because third-party receipt dataset rights require care. SHA-256 verified when retrieved locally; users may supply their own authorized copy for replay."
+    }
+  ],
+  "verification_scope": "Local authorized-source replay passed; linked evidence ZIP must be supplied separately for OCR policy and gate replay."
+}

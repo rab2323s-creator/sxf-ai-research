@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: Please cite the canonical study and version when using these materials.
+title: 'Gemini Transcribe 1 vs. Gemini Transcribe Live 1: Independent Speech-to-Text
+  Benchmark'
+type: dataset
+authors:
+- family-names: Abou Ghazy
+  given-names: Rabeh
+  website: https://www.linkedin.com/in/rabeh-abou-ghazy/
+- name: SXF / AI Research Team
+  website: https://sxf.si/research/
+version: v1.1
+date-released: '2026-12-13'
+url: https://sxf.si/research/gemini-transcribe-benchmark/
+repository-code: https://github.com/rab2323s-creator/sxf-ai-research/tree/main/studies/gemini-transcribe-benchmark/v1.1
+abstract: 130 paired conditions; 260 final transcripts; baseline, noise, accent and
+  workplace groups. Both original analysis scripts pass and published WER groups,
+  baseline bootstrap and extension diagnostics agree. No API rerun.
+keywords:
+- Speech recognition
+- AI benchmark
+- reproducible research
+preferred-citation:
+  type: report
+  title: 'Gemini Transcribe 1 vs. Gemini Transcribe Live 1: Independent Speech-to-Text
+    Benchmark'
+  authors:
+  - family-names: Abou Ghazy
+    given-names: Rabeh
+  - name: SXF / AI Research Team
+  year: 2026
+  url: https://sxf.si/research/gemini-transcribe-benchmark/
+  notes: Source date 2026-12-13; evidence imported 2027-01-01; repository folder v1.1.

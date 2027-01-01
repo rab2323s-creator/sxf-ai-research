@@ -1,71 +1,50 @@
-# SXF AI Search Benchmark
+# SXF AI Research
 
-**A persistent research repository for AI search evaluation.**
+**Original AI benchmarks, public research evidence and reproducible analysis.**
 
-Maintained by [Rabeh Abou Ghazy](https://www.linkedin.com/in/rabeh-abou-ghazy/) and [SXF / AI Research Team](https://sxf.si/research/).
-
-We collect repeated observations from AI-powered search interfaces and publish the questions, collection conditions, evidence, analysis code and limitations so that others can examine and reproduce our findings. This repository is designed for future study versions, additional engines and independently documented follow-up evaluations.
+Maintained by [Rabeh Abou Ghazy](https://www.linkedin.com/in/rabeh-abou-ghazy/) and [SXF / AI Research Team](https://sxf.si/research/). The website is the canonical publication venue; this repository is the central evidence and code archive. Each study has its own version, documented design, original public artifacts, provenance and limitations. We preserve negative findings and avoid combining incomparable evaluations into a single leaderboard.
 
 ## Research index
 
-| Release | Scope | Data and paper |
+| Study | Evidence and scope | Canonical article |
 | --- | --- | --- |
-| **v2027.1 — Google AI Mode vs ChatGPT Search** | 100 questions, 600 recorded attempts, 3 rounds, 10 topic groups | [2027 benchmark release](studies/google-ai-mode-vs-chatgpt-search/v2027.1/) · [Canonical paper](https://sxf.si/research/google-ai-mode-vs-chatgpt-search/) · [Research PDF](studies/google-ai-mode-vs-chatgpt-search/v2027.1/google-ai-mode-vs-chatgpt-search-benchmark-2027.pdf) |
+| [Google AI Mode vs ChatGPT Search (2027) — v2027.1](studies/google-ai-mode-vs-chatgpt-search/v2027.1/) | 100 questions; 600 recorded attempts; 3 rounds; 10 topic groups | [Read study](https://sxf.si/research/google-ai-mode-vs-chatgpt-search/) |
+| [Speech-to-Text Benchmark 2027: Whisper vs Parakeet vs Moonshine — v2.0](studies/speech-to-text-benchmark/v2.0/) | 2,880 trials; six CPU configurations; 40 readers; 160 audio variants | [Read study](https://sxf.si/research/speech-to-text-benchmark/) |
+| [Invoice OCR Accuracy Benchmark: When Three Engines Agree on the Wrong Amount — v1.0](studies/invoice-ocr-benchmark/v1.0/) | 720 main OCR calls: 360 controlled, 300 new real-receipt calls, 60 repeated controlled calls; three engines | [Read study](https://sxf.si/research/invoice-ocr-benchmark/) |
+| [Gemini Transcribe 1 vs. Gemini Transcribe Live 1: Independent Speech-to-Text Benchmark — v1.1](studies/gemini-transcribe-benchmark/v1.1/) | 130 paired conditions; 260 final transcripts; baseline, noise, accent and workplace groups | [Read study](https://sxf.si/research/gemini-transcribe-benchmark/) |
+| [Claude Sonnet 5.6 vs 5.5: Independent 36-Run Financial Reliability Benchmark — v1.0](studies/claude-sonnet-5-6-vs-5-5-benchmark/v1.0/) | 36 manual sessions; nine fictional financial scenarios; 24 historical + 12 extension sessions | [Read study](https://sxf.si/research/claude-sonnet-5-6-vs-5-5-benchmark/) |
 
-The versioned folder is a faithful copy of the public SXF study data, not a new experiment. Collection took place on 28–29 December 2026 UTC for the 2027 edition.
 
-## First release at a glance
+The research dates and edition names refer to the original studies, not new experiments. The four added collections are evidence imports on 1 January 2027. The search benchmark was collected 28–29 December 2026 UTC for the 2027 edition. No independent external peer review is claimed.
 
-| Measure | Google AI Mode | ChatGPT Search |
-| --- | ---: | ---: |
-| Scheduled attempts | 300 | 300 |
-| Primary matched answers | 298 | 298 |
-| Mean distinct copied candidate URLs | 7.54 | 2.33 |
-| At least one draft reference host | 244/295 | 233/295 |
-| Median copied words | 453.5 | 302 |
-| Mean defined round-to-round URL-set Jaccard | 0.422 | 0.451 |
-| Selected core-marker screen (32 questions) | 95/95 | 95/95 |
+## Verify and reproduce
 
-These are measures of the captured artifacts and a limited exploratory marker screen, not independently adjudicated all-claim accuracy or a ranking of the engines. The source bank and reference ledger, four known acquisition exceptions and sensitivity results are published alongside the data. The authors report reading and checking the entire corpus; per-item human scores and independent external review are not documented.
-
-## Reproduce the results
-
-Clone this repository or download the repository ZIP. Python 3.10+ is sufficient; no API keys, paid services or external Python packages are needed.
+Clone the repository or download the ZIP. Tested on Python 3.12; the speech aggregation needs NumPy, and the OCR audit needs Pillow and matplotlib. Install the optional replay dependencies in a virtual environment:
 
 ~~~bash
-python3 verify_release.py
+python3 -m pip install -r requirements-replay.txt
+python3 verify_studies.py
 ~~~
 
-This checks the versioned file manifest, validates the 600-slot corpus and runs the original analysis in a temporary directory, comparing the regenerated JSON and CSV results to the published files. To run the original analysis directly:
+For one study only, call `python3 verify_studies.py STUDY_SLUG` (see [study-index.json](study-index.json)). The OCR archive replay is opt-in: obtain the linked archive under applicable terms, then run `python3 verify_studies.py invoice-ocr-benchmark --ocr-archive /path/to/moneytrace-evidence.zip`. Without it, the verifier checks mirrored files and reports that the OCR replay was skipped. The original search-only `python3 verify_release.py` remains available with no dependencies. All replay checks are offline and leave released evidence unchanged. Do not use Python's optimized mode, which disables assertions used by the original scripts.
 
-~~~bash
-cd studies/google-ai-mode-vs-chatgpt-search/v2027.1
-python3 analyze.py
-~~~
+| Study | What the verification establishes |
+| --- | --- |
+| Google AI Mode vs ChatGPT Search (2027) | Checksums and three analysis outputs reproduced; limited marker screen, not independently adjudicated accuracy. |
+| Speech-to-Text Benchmark 2027: Whisper vs Parakeet vs Moonshine | Original aggregation reproduces all six published outputs byte-for-byte in the tested environment; audio/model inference not repeated. |
+| Invoice OCR Accuracy Benchmark: When Three Engines Agree on the Wrong Amount | Local source-archive replay passed: 6,480 policy decisions, 3,960 gate decisions and 60 repeat hashes. Supply the linked archive separately to repeat the audit; no OCR inference repeated. |
+| Gemini Transcribe 1 vs. Gemini Transcribe Live 1: Independent Speech-to-Text Benchmark | Both original analysis scripts pass and published WER groups, baseline bootstrap and extension diagnostics agree. No API rerun. |
+| Claude Sonnet 5.6 vs 5.5: Independent 36-Run Financial Reliability Benchmark | Reference arithmetic and ledger structure verified; not a transcript rescore or independent model validation. |
 
-## Explore the data
 
-- [100 questions](studies/google-ai-mode-vs-chatgpt-search/v2027.1/prompts.csv)
-- [600-slot capture metadata](studies/google-ai-mode-vs-chatgpt-search/v2027.1/capture-metadata.csv)
-- [Sanitized response corpus (ZIP)](studies/google-ai-mode-vs-chatgpt-search/v2027.1/response-corpus.zip)
-- [Reference review ledger](studies/google-ai-mode-vs-chatgpt-search/v2027.1/reference-ledger.csv)
-- [Core-marker rules](studies/google-ai-mode-vs-chatgpt-search/v2027.1/core-check-rules.json) and [evidence](studies/google-ai-mode-vs-chatgpt-search/v2027.1/core-check-evidence.csv)
-- [Full results](studies/google-ai-mode-vs-chatgpt-search/v2027.1/results.json) · [category results](studies/google-ai-mode-vs-chatgpt-search/v2027.1/category-results.csv) · [round results](studies/google-ai-mode-vs-chatgpt-search/v2027.1/round-results.csv)
-- [Collection manifest](studies/google-ai-mode-vs-chatgpt-search/v2027.1/collection-manifest.json) · [acquisition exceptions](studies/google-ai-mode-vs-chatgpt-search/v2027.1/acquisition-exceptions.csv)
-- [Study codebook and methodology](studies/google-ai-mode-vs-chatgpt-search/v2027.1/README.md)
+Verification covers the published evidence and specified computations, not independent factual judgment, live reruns or real-world safety. The large speech audio corpus and OCR evidence ZIP are linked to immutable source snapshots, not mirrored; no model weights or private acquisition archives are included.
 
-## Cite this research
+## Citation and provenance
 
-Abou Ghazy, R., & SXF / AI Research Team. (2027 edition). *Google AI Mode vs ChatGPT Search (2027): A Benchmark of 100 Questions and 600 Search Attempts*. SXF / AI. Study version 2.0; repository release v2027.1. https://sxf.si/research/google-ai-mode-vs-chatgpt-search/
-
-See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and [citation.bib](studies/google-ai-mode-vs-chatgpt-search/v2027.1/citation.bib) for BibTeX. A DOI has not been assigned.
+Please cite the specific study using its citation file, version and canonical article. Root [CITATION.cff](CITATION.cff) cites the overall research collection; individual releases contain citation metadata or the original BibTeX citation. The [machine-readable study index](study-index.json) helps locate the evidence. New release manifests give the source snapshot, original Git blob identity, local SHA-256 and file size for each mirrored source file. The source documents retain their historical wording.
 
 ## Research integrity and reuse
 
-Original provider output is not an authoritative source. We distinguish collected responses, draft expected claims, retrieved reference evidence and genuinely adjudicated findings. The corpus is a sanitized public derivative: an unrelated clipboard log is withheld; URL normalization and known exceptions are documented. No external peer review or independent all-claim scoring is claimed. Original analysis code is available under MIT; original researcher-authored materials owned by SXF are available under CC BY 4.0. Captured responses and other third-party material are excluded from these licenses. See [RIGHTS.md](RIGHTS.md) for the exact scope.
+Published numerical results and code are distinct from raw provider outputs and upstream materials. Researcher-owned original code is MIT; researcher-owned original data, analysis and writing are CC BY 4.0, subject to the precise grant in [RIGHTS.md](RIGHTS.md). Third-party licenses, provider-generated outputs and source corpus attributions remain separate. No third-party rights are granted by SXF. Please report methodological or reproducibility issues through [Issues](https://github.com/rab2323s-creator/sxf-ai-research/issues), specifying study, version and affected evidence.
 
-We welcome reproducibility reports and methodological corrections through the repository's [Issues](https://github.com/rab2323s-creator/sxf-ai-search-benchmark/issues). Please identify the study version and question/round where relevant.
-
-## Versioning
-
-The repository is intended to remain stable over time. Each benchmark cohort receives a separate study and release directory; future data and results must not silently overwrite prior releases. Corrections should be documented in [CHANGELOG.md](CHANGELOG.md).
+We preserve prior release directories and document corrections in [CHANGELOG.md](CHANGELOG.md). No DOI assigned to this repository; no external endorsement is implied.

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: Please cite the canonical study and version when using these materials.
+title: 'Claude Sonnet 5.6 vs 5.5: Independent 36-Run Financial Reliability Benchmark'
+type: dataset
+authors:
+- family-names: Abou Ghazy
+  given-names: Rabeh
+  website: https://www.linkedin.com/in/rabeh-abou-ghazy/
+- name: SXF / AI Research Team
+  website: https://sxf.si/research/
+version: v1.0
+date-released: '2026-12-22'
+url: https://sxf.si/research/claude-sonnet-5-6-vs-5-5-benchmark/
+repository-code: https://github.com/rab2323s-creator/sxf-ai-research/tree/main/studies/claude-sonnet-5-6-vs-5-5-benchmark/v1.0
+abstract: 36 manual sessions; nine fictional financial scenarios; 24 historical +
+  12 extension sessions. Reference arithmetic and ledger structure verified; not a
+  transcript rescore or independent model validation.
+keywords:
+- Agent reliability
+- AI benchmark
+- reproducible research
+preferred-citation:
+  type: report
+  title: 'Claude Sonnet 5.6 vs 5.5: Independent 36-Run Financial Reliability Benchmark'
+  authors:
+  - family-names: Abou Ghazy
+    given-names: Rabeh
+  - name: SXF / AI Research Team
+  year: 2026
+  url: https://sxf.si/research/claude-sonnet-5-6-vs-5-5-benchmark/
+  notes: Source date 2026-12-22; evidence imported 2027-01-01; repository folder v1.0.

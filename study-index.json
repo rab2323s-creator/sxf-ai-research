@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/rab2323s-creator/sxf-ai-research",
+  "updated": "2027-01-01",
+  "studies": [
+    {
+      "slug": "google-ai-mode-vs-chatgpt-search",
+      "version": "v2027.1",
+      "title": "Google AI Mode vs ChatGPT Search (2027)",
+      "date": "2027-01-01",
+      "scope": "100 questions; 600 recorded attempts; 3 rounds; 10 topic groups",
+      "check": "Checksums and three analysis outputs reproduced; limited marker screen, not independently adjudicated accuracy.",
+      "section": "AI search",
+      "canonical_url": "https://sxf.si/research/google-ai-mode-vs-chatgpt-search/",
+      "path": "studies/google-ai-mode-vs-chatgpt-search/v2027.1/"
+    },
+    {
+      "slug": "speech-to-text-benchmark",
+      "version": "v2.0",
+      "title": "Speech-to-Text Benchmark 2027: Whisper vs Parakeet vs Moonshine",
+      "date": "2026-12-07",
+      "scope": "2,880 trials; six CPU configurations; 40 readers; 160 audio variants",
+      "check": "Original aggregation reproduces all six published outputs byte-for-byte in the tested environment; audio/model inference not repeated.",
+      "section": "Speech recognition",
+      "canonical_url": "https://sxf.si/research/speech-to-text-benchmark/",
+      "path": "studies/speech-to-text-benchmark/v2.0/"
+    },
+    {
+      "slug": "invoice-ocr-benchmark",
+      "version": "v1.0",
+      "title": "Invoice OCR Accuracy Benchmark: When Three Engines Agree on the Wrong Amount",
+      "date": "2026-12-17",
+      "scope": "720 main OCR calls: 360 controlled, 300 new real-receipt calls, 60 repeated controlled calls; three engines",
+      "check": "Local source-archive replay passed: 6,480 policy decisions, 3,960 gate decisions and 60 repeat hashes. Supply the linked archive separately to repeat the audit; no OCR inference repeated.",
+      "section": "Document intelligence",
+      "canonical_url": "https://sxf.si/research/invoice-ocr-benchmark/",
+      "path": "studies/invoice-ocr-benchmark/v1.0/"
+    },
+    {
+      "slug": "gemini-transcribe-benchmark",
+      "version": "v1.1",
+      "title": "Gemini Transcribe 1 vs. Gemini Transcribe Live 1: Independent Speech-to-Text Benchmark",
+      "date": "2026-12-13",
+      "scope": "130 paired conditions; 260 final transcripts; baseline, noise, accent and workplace groups",
+      "check": "Both original analysis scripts pass and published WER groups, baseline bootstrap and extension diagnostics agree. No API rerun.",
+      "section": "Speech recognition",
+      "canonical_url": "https://sxf.si/research/gemini-transcribe-benchmark/",
+      "path": "studies/gemini-transcribe-benchmark/v1.1/"
+    },
+    {
+      "slug": "claude-sonnet-5-6-vs-5-5-benchmark",
+      "version": "v1.0",
+      "title": "Claude Sonnet 5.6 vs 5.5: Independent 36-Run Financial Reliability Benchmark",
+      "date": "2026-12-22",
+      "scope": "36 manual sessions; nine fictional financial scenarios; 24 historical + 12 extension sessions",
+      "check": "Reference arithmetic and ledger structure verified; not a transcript rescore or independent model validation.",
+      "section": "Agent reliability",
+      "canonical_url": "https://sxf.si/research/claude-sonnet-5-6-vs-5-5-benchmark/",
+      "path": "studies/claude-sonnet-5-6-vs-5-5-benchmark/v1.0/"
+    }
+  ]
+}

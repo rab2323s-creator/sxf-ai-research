@@ -1,21 +1,20 @@
 # Rights and reuse
 
-This research repository intentionally uses scoped licenses rather than applying a blanket license to every file.
+This repository uses scoped licenses, not a blanket license for every file.
 
-## Original analysis code — MIT
+- **MIT** ([license](LICENSES/MIT.txt)): original analysis, verification, and benchmark code authored and owned by the SXF maintainers, including the repository replay tools. Existing third-party copyright and license terms are preserved.
+- **CC BY 4.0** ([license](LICENSES/CC-BY-4.0.md)): original researcher-authored question text, method descriptions, fictional fixtures, codebooks, editorial analysis, aggregated numerical results and structured research metadata owned by SXF. This includes original authored portions of the reports and public data, solely to the extent SXF holds the relevant rights. Attribute Rabeh Abou Ghazy and SXF / AI Research Team, link the study and license, and indicate modifications.
 
-The repository maintainers license their original code in `verify_release.py` and each versioned study's `analyze.py` under the [MIT License](LICENSES/MIT.txt), to the extent they hold the relevant rights.
+## Exclusions and source terms
 
-## Original researcher-authored material — CC BY 4.0
+No new license is granted by SXF to generated model outputs or transcripts, third-party reference texts, quoted passages, source pages, model weights, logos or trademarks, actual receipt content or other material for which SXF does not hold rights. Mixed files and archives may contain original and excluded material. Public access does not imply unrestricted reuse.
 
-The maintainers license the original researcher-authored benchmark question text, method descriptions, codebook, editorial analysis, aggregated numerical results, and original structured research metadata they own under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.md). This includes original authored portions of the study PDF, README, prompts, manifest, derived metrics, and review rules. Attribution must identify Rabeh Abou Ghazy and SXF / AI Research Team, link to the study and license, and indicate modifications where applicable. These permissions apply solely to the rights held by the maintainers.
+- AI search: sanitized public response corpus, supplements and source excerpts are excluded from new grants. Original private acquisition archive withheld.
+- Speech-to-text: LibriSpeech source content and derivatives retain CC BY 4.0 attribution in the original dataset description. Audio archive linked, not mirrored. Model weight terms are separate.
+- Gemini Transcribe: preserve LibriSpeech and VCTK corpus attribution and the distinct VoiceCodeBench non-audio MIT license and copyright. No source audio redistributed.
+- Invoice OCR: SROIE upstream dataset terms remain applicable. The original evidence ZIP is linked rather than redistributed. Public replay begins with published numeric spans for real receipts; raw real-receipt text, images and geometry are intentionally withheld. Synthetic fixtures and original annotations are covered only where SXF owns rights.
+- Claude financial reliability: fictional case descriptions and original annotations are covered only where SXF owns rights. Model response exports and other third-party elements remain excluded.
 
-## Excluded material
+See each study README and original source notices for exact attributions. These notices do not restrict uses permitted by applicable law or an applicable third-party license.
 
-No new license is granted by SXF to the generated search responses, response-corpus.zip, supplemental captures, quoted or copied passages from responses or sources (including evidence excerpts), linked source pages, third-party logos, trademarks, or other material for which SXF does not hold the relevant rights. Mixed files may contain both original researcher-authored annotations and excluded third-party material. The public corpus is provided for transparent research inspection, subject to applicable rights and any relevant terms. The original private acquisition archive is withheld.
-
-Access to a public repository does not establish that every included item is freely licensable. This notice does not restrict uses permitted by applicable law or an applicable third-party license.
-
-## Preferred attribution
-
-Rabeh Abou Ghazy & SXF / AI Research Team — [SXF AI Search Benchmark](https://github.com/rab2323s-creator/sxf-ai-search-benchmark), release v2027.1, [canonical study](https://sxf.si/research/google-ai-mode-vs-chatgpt-search/).
+Preferred attribution: Rabeh Abou Ghazy & SXF / AI Research Team — [SXF AI Research](https://github.com/rab2323s-creator/sxf-ai-research), specific study and version, canonical article at https://sxf.si/research/.

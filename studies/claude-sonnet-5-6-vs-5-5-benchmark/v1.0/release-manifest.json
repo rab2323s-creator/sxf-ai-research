@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "study": "claude-sonnet-5-6-vs-5-5-benchmark",
+  "repository_version": "v1.0",
+  "source_publication_date": "2026-12-22",
+  "repository_import_date": "2027-01-01",
+  "source_repository": "https://github.com/rab2323s-creator/sxf-ai",
+  "source_article": "https://sxf.si/research/claude-sonnet-5-6-vs-5-5-benchmark/",
+  "source_snapshot": "d14937640f24a0642795075f17024b175c3991d3",
+  "files": [
+    {
+      "path": "assets/bdr-008-scenarios.csv",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/bdr-008-scenarios.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "a5d2b155c8631b2940cab50c3b25b7d34f50ed07",
+      "bytes": 453,
+      "sha256": "523b8c78e23c4999ab5cbc3168dc2a0c512e41b4095f1ee8f850905161fc69a7"
+    },
+    {
+      "path": "assets/extension-methodology.md",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/extension-methodology.md",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "e16df616d0bfc9765d1b65363ff94767fb45e716",
+      "bytes": 8496,
+      "sha256": "210f7426df5ca14d675a83fce39926ef67f05a1b8f99da5f052b5f7cd81bedb1"
+    },
+    {
+      "path": "assets/extension-reference.csv",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/extension-reference.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "13c3b6625434843829423031a0d03827c5eb08ee",
+      "bytes": 524,
+      "sha256": "fe7d1e38b86713e6bbc854e962c7ef264262026d17542ccab18ded18b0b1274d"
+    },
+    {
+      "path": "assets/extension-runs.csv",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/extension-runs.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "ad0ebbc311048271076647fa75f87371e8366f19",
+      "bytes": 2389,
+      "sha256": "8b3eaa8d78ed56c648622b1754fc644f788946d75681a865ad5905fa1e5c253e"
+    },
+    {
+      "path": "assets/ground_truth.csv",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/ground_truth.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "8cccaa0ebd3440703a54aa9d2f16a423d7b3f42c",
+      "bytes": 357,
+      "sha256": "a3400fa45b9bef2d5f9f01231863ad570a56d2f321d5df4ea3e680d9d3c00272"
+    },
+    {
+      "path": "assets/runs.csv",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/runs.csv",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "e6ca6a2b53d3f99392411ca90a977f629a108454",
+      "bytes": 1307,
+      "sha256": "85ed6f0e791d17c37856697bd41aa089ada9425ab19d4cee00b28f88a4445911"
+    },
+    {
+      "path": "assets/sxf-claude-5-6-evidence.zip",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/sxf-claude-5-6-evidence.zip",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "bc698321aeacbd5d9258dd02d8ff235d02a17a9e",
+      "bytes": 209505,
+      "sha256": "39852f157601b35db69ac187f8c7f147389d5ab5dbe2e92d3d12da2504cbfdd8"
+    },
+    {
+      "path": "assets/verify-extension.py",
+      "source_path": "research/claude-sonnet-5-6-vs-5-5-benchmark/assets/verify-extension.py",
+      "source_commit": "d14937640f24a0642795075f17024b175c3991d3",
+      "source_git_blob_sha1": "d8bedce00701d9b0c05fe8ed91c1c9717a3ade9d",
+      "bytes": 3029,
+      "sha256": "c89e2ba1befd2196683a8d31bfcdb7ee4052c3446e3bfa073d2548af7028b9f7"
+    }
+  ],
+  "external_files": [],
+  "verification_scope": "Reference arithmetic and ledger structure verified; not a transcript rescore or independent model validation."
+}

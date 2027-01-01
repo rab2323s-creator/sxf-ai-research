@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: Please cite the canonical study and version when using these materials.
+title: 'Speech-to-Text Benchmark 2027: Whisper vs Parakeet vs Moonshine'
+type: dataset
+authors:
+- family-names: Abou Ghazy
+  given-names: Rabeh
+  website: https://www.linkedin.com/in/rabeh-abou-ghazy/
+- name: SXF / AI Research Team
+  website: https://sxf.si/research/
+version: v2.0
+date-released: '2026-12-07'
+url: https://sxf.si/research/speech-to-text-benchmark/
+repository-code: https://github.com/rab2323s-creator/sxf-ai-research/tree/main/studies/speech-to-text-benchmark/v2.0
+abstract: 2,880 trials; six CPU configurations; 40 readers; 160 audio variants. Original
+  aggregation reproduces all six published outputs byte-for-byte in the tested environment;
+  audio/model inference not repeated.
+keywords:
+- Speech recognition
+- AI benchmark
+- reproducible research
+preferred-citation:
+  type: report
+  title: 'Speech-to-Text Benchmark 2027: Whisper vs Parakeet vs Moonshine'
+  authors:
+  - family-names: Abou Ghazy
+    given-names: Rabeh
+  - name: SXF / AI Research Team
+  year: 2027
+  url: https://sxf.si/research/speech-to-text-benchmark/
+  notes: Source date 2026-12-07; evidence imported 2027-01-01; repository folder v2.0.
