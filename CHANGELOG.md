@@ -1,5 +1,11 @@
 # Changelog
 
+## Search benchmark v2027.2 — 2027-01-01
+
+- Added the author-team reported 100-question composite assessment, its rubric, topic and sensitivity results, deterministic analysis and updated research PDF (study version 2.1).
+- Recomputed response-weighted means of 91.73/100 for ChatGPT Search and 89.67/100 for Google AI Mode; published equal-question results and all question means.
+- Preserved the original v2027.1 acquisition release, response corpus and source audit unchanged. The new data are reported question-level means, not reconstructed individual grades.
+
 ## Research collection expansion — 2027-01-01
 
 - Repository renamed to `sxf-ai-research`; updated root citation, research index and scoped rights documentation.

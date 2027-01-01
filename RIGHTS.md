@@ -9,7 +9,7 @@ This repository uses scoped licenses, not a blanket license for every file.
 
 No new license is granted by SXF to generated model outputs or transcripts, third-party reference texts, quoted passages, source pages, model weights, logos or trademarks, actual receipt content or other material for which SXF does not hold rights. Mixed files and archives may contain original and excluded material. Public access does not imply unrestricted reuse.
 
-- AI search: sanitized public response corpus, supplements and source excerpts are excluded from new grants. Original private acquisition archive withheld.
+- AI search: sanitized public response corpus, supplements and source excerpts are excluded from new grants. Original private acquisition archive withheld. The v2027.2 original question-level numerical assessment and analysis are covered by CC BY 4.0 to the extent SXF holds rights; original analysis code is MIT.
 - Speech-to-text: LibriSpeech source content and derivatives retain CC BY 4.0 attribution in the original dataset description. Audio archive linked, not mirrored. Model weight terms are separate.
 - Gemini Transcribe: preserve LibriSpeech and VCTK corpus attribution and the distinct VoiceCodeBench non-audio MIT license and copyright. No source audio redistributed.
 - Invoice OCR: SROIE upstream dataset terms remain applicable. The original evidence ZIP is linked rather than redistributed. Public replay begins with published numeric spans for real receipts; raw real-receipt text, images and geometry are intentionally withheld. Synthetic fixtures and original annotations are covered only where SXF owns rights.
