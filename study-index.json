@@ -8,11 +8,17 @@
       "version": "v2027.1",
       "title": "Google AI Mode vs ChatGPT Search (2027)",
       "date": "2027-01-01",
-      "scope": "100 questions; 600 recorded attempts; 3 rounds; 10 topic groups",
-      "check": "Checksums and three analysis outputs reproduced; limited marker screen, not independently adjudicated accuracy.",
+      "scope": "100 questions; 600 recorded attempts; 3 rounds; 10 topic groups; 599 reported numeric ratings",
+      "check": "Original capture checksums and three acquisition outputs reproduced; 100 reported question-level score summaries and both derived quality outputs verified.",
       "section": "AI search",
       "canonical_url": "https://sxf.si/research/google-ai-mode-vs-chatgpt-search/",
-      "path": "studies/google-ai-mode-vs-chatgpt-search/v2027.1/"
+      "path": "studies/google-ai-mode-vs-chatgpt-search/v2027.1/",
+      "assessment_release": {
+        "version": "v2027.2",
+        "path": "studies/google-ai-mode-vs-chatgpt-search/v2027.2/",
+        "date": "2027-01-01",
+        "study_version": "2.1"
+      }
     },
     {
       "slug": "speech-to-text-benchmark",

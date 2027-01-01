@@ -143,6 +143,12 @@ def main():
         print(f"\n=== {slug} {item['version']} ===", flush=True)
         if slug == "google-ai-mode-vs-chatgpt-search":
             subprocess.run([sys.executable, str(ROOT / "verify_release.py")], check=True)
+            quality = ROOT / item["assessment_release"]["path"]
+            for record in load(quality / "release-manifest.json")["files"]:
+                payload = (quality / record["path"]).read_bytes()
+                require(len(payload) == record["bytes"], f"Wrong size: {record['path']}")
+                require(hashlib.sha256(payload).hexdigest() == record["sha256"], f"Wrong digest: {record['path']}")
+            subprocess.run([sys.executable, str(quality / "analyze-quality.py"), "--check"], check=True)
             continue
         release = ROOT / item["path"]
         verify_manifest(release)
