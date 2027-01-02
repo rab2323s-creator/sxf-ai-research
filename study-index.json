@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/rab2323s-creator/sxf-ai-research",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "studies": [
     {
       "slug": "google-ai-mode-vs-chatgpt-search",
@@ -19,6 +19,17 @@
         "date": "2027-01-01",
         "study_version": "2.1"
       }
+    },
+    {
+      "slug": "ai-search-citation-quality",
+      "version": "v1.0",
+      "title": "AI Search Citation Quality: Why More Sources Do Not Mean Better Answers",
+      "date": "2027-01-02",
+      "scope": "Secondary analysis of 600 scheduled attempts and 298 primary matched pairs, linked to 100 reported question-level composite means per engine.",
+      "check": "Pinned original inputs and derived release checksums verified. All six numerical outputs reproduced offline.",
+      "section": "AI search",
+      "canonical_url": "https://sxf.si/research/ai-search-citation-quality/",
+      "path": "studies/ai-search-citation-quality/v1.0/"
     },
     {
       "slug": "speech-to-text-benchmark",
