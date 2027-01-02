@@ -1,5 +1,10 @@
 # Changelog
 
+## AI Search Citation Quality v1.0 — 2027-01-02
+
+- Added a secondary analysis of the existing v2027.1 captures and v2027.2 question-level assessment.
+- Released five analysis CSVs, a JSON results bundle, source evidence codebooks, the report PDF, and an offline replay with pinned upstream checksums.
+
 ## Search benchmark v2027.2 — 2027-01-01
 
 - Added the author-team reported 100-question composite assessment, its rubric, topic and sensitivity results, deterministic analysis and updated research PDF (study version 2.1).

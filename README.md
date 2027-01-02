@@ -9,6 +9,7 @@ Maintained by [Rabeh Abou Ghazy](https://www.linkedin.com/in/rabeh-abou-ghazy/) 
 | Study | Evidence and scope | Canonical article |
 | --- | --- | --- |
 | [Google AI Mode vs ChatGPT Search (2027) — v2027.2](studies/google-ai-mode-vs-chatgpt-search/v2027.2/) · [Original acquisition v2027.1](studies/google-ai-mode-vs-chatgpt-search/v2027.1/) | 100 questions; 600 attempts; 3 rounds; 599 reported numeric ratings; 10 topics | [Read study](https://sxf.si/research/google-ai-mode-vs-chatgpt-search/) |
+| [AI Search Citation Quality — v1.0](studies/ai-search-citation-quality/v1.0/) | Secondary analysis of 298 matched search pairs and 100 reported question means. Domain diversity, reference matching, quality and stability. | [Read study](https://sxf.si/research/ai-search-citation-quality/) |
 | [Speech-to-Text Benchmark 2027: Whisper vs Parakeet vs Moonshine — v2.0](studies/speech-to-text-benchmark/v2.0/) | 2,880 trials; six CPU configurations; 40 readers; 160 audio variants | [Read study](https://sxf.si/research/speech-to-text-benchmark/) |
 | [Invoice OCR Accuracy Benchmark: When Three Engines Agree on the Wrong Amount — v1.0](studies/invoice-ocr-benchmark/v1.0/) | 720 main OCR calls: 360 controlled, 300 new real-receipt calls, 60 repeated controlled calls; three engines | [Read study](https://sxf.si/research/invoice-ocr-benchmark/) |
 | [Gemini Transcribe 1 vs. Gemini Transcribe Live 1: Independent Speech-to-Text Benchmark — v1.1](studies/gemini-transcribe-benchmark/v1.1/) | 130 paired conditions; 260 final transcripts; baseline, noise, accent and workplace groups | [Read study](https://sxf.si/research/gemini-transcribe-benchmark/) |
@@ -31,6 +32,7 @@ For one study only, call `python3 verify_studies.py STUDY_SLUG` (see [study-inde
 | Study | What the verification establishes |
 | --- | --- |
 | Google AI Mode vs ChatGPT Search (2027) | Original capture checksums and three acquisition outputs reproduced; 100 reported question-level score summaries and both derived quality outputs verified. |
+| AI Search Citation Quality | Original acquisition and assessment checksums verified, with all six numerical outputs reproduced offline. |
 | Speech-to-Text Benchmark 2027: Whisper vs Parakeet vs Moonshine | Original aggregation reproduces all six published outputs byte-for-byte in the tested environment; audio/model inference not repeated. |
 | Invoice OCR Accuracy Benchmark: When Three Engines Agree on the Wrong Amount | Local source-archive replay passed: 6,480 policy decisions, 3,960 gate decisions and 60 repeat hashes. Supply the linked archive separately to repeat the audit; no OCR inference repeated. |
 | Gemini Transcribe 1 vs. Gemini Transcribe Live 1: Independent Speech-to-Text Benchmark | Both original analysis scripts pass and published WER groups, baseline bootstrap and extension diagnostics agree. No API rerun. |

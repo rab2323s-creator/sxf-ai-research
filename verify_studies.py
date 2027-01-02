@@ -151,6 +151,11 @@ def main():
             subprocess.run([sys.executable, str(quality / "analyze-quality.py"), "--check"], check=True)
             continue
         release = ROOT / item["path"]
+        if slug == "ai-search-citation-quality":
+            search = ROOT / "studies" / "google-ai-mode-vs-chatgpt-search"
+            print(run(release / "analyze.py", "--benchmark", search / "v2027.1",
+                      "--quality", search / "v2027.2", "--check"), end="")
+            continue
         verify_manifest(release)
         with tempfile.TemporaryDirectory(prefix="sxf-replay-") as directory:
             if slug == "invoice-ocr-benchmark":
